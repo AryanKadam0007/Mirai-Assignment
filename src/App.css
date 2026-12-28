@@ -1,0 +1,63 @@
+body {
+  background-color: lightblue;
+  font-family: Arial;
+}
+
+.container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 25px;
+  background-color: white;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px gray;
+}
+
+h1 {
+  color: rgb(51, 239, 92);
+}
+
+h2 {
+  font-size: 50px;
+  color: blue;
+}
+
+.step {
+  margin: 20px;
+}
+
+input {
+  width: 60px;
+  padding: 5px;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: blue;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: darkblue;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background-color: #eeeeee;
+  margin: 5px;
+  padding: 8px;
+  border-radius: 5px;
+}
